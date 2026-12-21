@@ -1,0 +1,11 @@
+# Build outputs and local files
+*.o
+*.elf
+*.bin
+*.map
+Debug/
+Release/
+.metadata/
+.vscode/
+__pycache__/
+*.env

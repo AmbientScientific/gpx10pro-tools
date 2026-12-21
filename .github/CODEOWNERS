@@ -1,0 +1,4 @@
+# Proposed code owners – enable after the GitHub teams exist (see GITHUB-SETUP-AND-PERMISSIONS.md).
+# GitHub shows an error for teams that do not exist, so the lines stay commented until then.
+# *                     @AmbientScientific/<department-team>   (Software / Tools)
+# /docs/                @AmbientScientific/<department-team>

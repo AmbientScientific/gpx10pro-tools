@@ -1,0 +1,16 @@
+name: Documentation problem
+description: Report an error or gap in documentation.
+labels: ["documentation"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Document and section
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing?
+    validations:
+      required: true

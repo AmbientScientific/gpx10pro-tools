@@ -1,0 +1,37 @@
+name: Bug report
+description: Report a reproducible problem in this repository's content or code.
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Do not include credentials, customer data, proprietary code or internal logs.
+        Customer-specific problems go to your private customer repository.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: SDK / toolchain / tool / document version or release tag.
+    validations:
+      required: true
+  - type: input
+    id: board
+    attributes:
+      label: Board
+      description: e.g. CRT Pro DVK or Neura Sense board, with board revision if known.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result (console output, error message)
+    validations:
+      required: true
